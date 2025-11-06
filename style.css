@@ -1,0 +1,19 @@
+h1{
+    font-size: 3rem;
+    text-transform: uppercase;
+}
+.motivation-img{
+    width: 100%;
+    border: 5px white solid;
+}
+.poster{
+    width: 50%;
+    margin-left: 25%;
+    margin-top: 10%;
+    color: white;
+    font-family: "Caveat", cursive;
+    text-align: center;
+}
+body{
+    background-color: black;
+}
